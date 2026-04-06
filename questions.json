@@ -1,0 +1,39 @@
+{
+  "heading": "G9NL_Past Tense Part I(Writing)",
+  "topics": [
+    {
+      "heading": "Past Tense Part I",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Careened”, which means - To tilt, lean, or lurch from side to side while in motion; often used for vehicles or ships.",
+          "text_area": "",
+          "answer": ["The bicycle careened wildly down the slope, barely missing the stone wall at the bottom."]
+        },
+        
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Suffused”, which means - Gradually spread through or over something, often referring to light, colour, or emotion.",
+          "text_area": "",
+          "answer": ["Her cheeks were suffused with a warm blush when she received the compliment."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Inviolate”, which means - Free from violation, untouched, or kept pure and intact.",
+          "text_area": "",
+          "answer": ["The sacred text remained inviolate, preserved through centuries without alteration."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>Think about a recent sports day/annual day (or something similar) at your school. </b><br>Describe what happened during the day — what events took place, what you were doing, and what the highlights were.<br>Use only the simple past or the past continuous tense to write.<br>(Word limit 100-150)",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
